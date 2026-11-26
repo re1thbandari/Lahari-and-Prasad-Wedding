@@ -1,21 +1,11 @@
-PRASAD & LAHARI — WEDDING WEBSITE
-=================================
+PRASAD & LAHARI WEDDING WEBSITE
 
-FILES
-- index.html          Main website page
-- temple-hero.png     Temple/palace hero artwork
-- story-panels.png    Illustrated story artwork
+Upload these files together to the ROOT of your GitHub repository:
+- index.html
+- temple-hero.png
+- story-panels.png (kept as supplied; no longer used as a stretched background)
 
-GITHUB PAGES UPLOAD
-1. Open your GitHub repository: Lahari-and-Prasad-Wedding
-2. Choose Add file > Upload files.
-3. Extract this ZIP on your computer.
-4. Select ALL THREE files inside the extracted folder and drag them into GitHub.
-5. Commit changes to the main branch.
-6. Go to Settings > Pages.
-7. Under Build and deployment, choose "Deploy from a branch".
-8. Select branch "main" and folder "/ (root)", then Save.
+The HTML uses temple-hero.png for the hero, story, procession and venue image sections.
+Keep all files in the same folder. Do not rename the image files.
 
-IMPORTANT
-Keep index.html and both PNG files together in the repository root.
-Do not upload this ZIP as a ZIP file. Extract it first and upload the three files.
+After uploading, commit the changes. GitHub Pages should redeploy automatically.
