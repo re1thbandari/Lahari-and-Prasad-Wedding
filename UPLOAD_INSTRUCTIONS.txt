@@ -1,11 +1,17 @@
-PRASAD & LAHARI WEDDING WEBSITE
+Prasad & Lahari wedding website update
 
-Upload these files together to the ROOT of your GitHub repository:
+Upload/replace these files at the ROOT of your GitHub repository:
 - index.html
 - temple-hero.png
-- story-panels.png (kept as supplied; no longer used as a stretched background)
+- story-arch.png
+- lotus-garden.png
 
-The HTML uses temple-hero.png for the hero, story, procession and venue image sections.
-Keep all files in the same folder. Do not rename the image files.
+Changes in this version:
+- Removed the entire top navigation, including the P & L monogram and menu tabs.
+- Removed the secondary name “(Shirish)” from the opening hero.
+- Kept the main “Prasad & Lahari” name typography unchanged.
+- Increased the supporting hero text and date size.
+- Made the hero exactly one viewport tall on desktop and mobile.
+- Upscaled and sharpened the existing hero artwork.
 
-After uploading, commit the changes. GitHub Pages should redeploy automatically.
+Keep all four files together in the repository root. Commit changes; GitHub Pages will redeploy automatically.
