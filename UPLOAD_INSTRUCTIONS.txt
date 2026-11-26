@@ -1,17 +1,21 @@
-Prasad & Lahari wedding website update
+PRASAD & LAHARI — FLORAL ROYAL WEBSITE
 
-Upload/replace these files at the ROOT of your GitHub repository:
-- index.html
-- temple-hero.png
-- story-arch.png
-- lotus-garden.png
+GitHub Pages upload:
+1. Extract this ZIP.
+2. Upload index.html and the complete assets folder to the ROOT of the existing Lahari-and-Prasad-Wedding repository.
+3. Replace files with the same names when GitHub prompts you.
+4. Commit changes.
 
-Changes in this version:
-- Removed the entire top navigation, including the P & L monogram and menu tabs.
-- Removed the secondary name “(Shirish)” from the opening hero.
-- Kept the main “Prasad & Lahari” name typography unchanged.
-- Increased the supporting hero text and date size.
-- Made the hero exactly one viewport tall on desktop and mobile.
-- Upscaled and sharpened the existing hero artwork.
+Pages:
+1. Animated clickable invitation opening.
+2. Full-screen floral hero.
+3. Wedding countdown.
+4. Wedding date, muhurtham and venue details.
+5. Original floral-art photo feature.
+6. Venue and family blessings.
 
-Keep all four files together in the repository root. Commit changes; GitHub Pages will redeploy automatically.
+Wedding details transcribed from the invitation:
+Thursday, 03 December 2026, 11:25 AM.
+Kings Gardens Function Hall, Maddikunta Chowrastha, Sadashivapet, Sangareddy District, Telangana.
+
+No Our Story section. No temple/palace theme. No navigation menu.
